@@ -22,6 +22,8 @@ def main():
         "Tayda: ",
         "if you want.",
         "four 10 pin sections.",
+        "indicates CATHODE",
+        "component",
     ]
     valsWspace = [
         "TL072 or TL082",
@@ -42,11 +44,17 @@ def main():
         "40 Pin 2.54mm Single",
         "Row Female Pin Header",
         "Row Pin Header Strip",
+        "78L05M or 78L05",
+        "79L05M or 79L05",
     ]
 
     with open(sys.argv[2], "w") as csvfile:
         writer = csv.writer(csvfile)
         for l in lines:
+            print(l)
+            if 'Additional notes:' in l:
+                print("End of BOM")
+                break
             l = l.rstrip()
             l = re.sub(r"\s+", " ", l)
 

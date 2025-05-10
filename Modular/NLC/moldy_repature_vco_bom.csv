@@ -27,8 +27,8 @@ x = Soldered,VALUE,QUANTITY,DETAILS,x = In Stock
 ,TL072 or TL082,3,Soic Tayda: A-1139,
 ,TL074 or TL084,1,soic Tayda: A-1140 or A-1137,
 ,TL431,2,sot23-3 see notes,
-,78L05M,or,78L05 1 Tayda: A-176 or A-629,
-,79L05M,or,79L05 1 Tayda: A-4676,
+,78L05M or 78L05,1,Tayda: A-176 or A-629,
+,79L05M or 79L05,1,Tayda: A-4676,
 ,LL4148 diode,1,sod-80 Tayda: A-1213,
 ,SSI2131,1,,
 ,Eurorack 10 pin power,,,
@@ -38,7 +38,7 @@ x = Soldered,VALUE,QUANTITY,DETAILS,x = In Stock
 ,rectifier or 10R,,,
 ,2,SMD,SEE NOTES #1. dot on PCB,
 ,indicates,CATHODE,(stripe on,
-component).
+,,,component).,
 ,3.5MM SOCKET Kobiconn,,,
 style
 ,10,Tayda:,A-2563 or Thonkiconn Jacks,

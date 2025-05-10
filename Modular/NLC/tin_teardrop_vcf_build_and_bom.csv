@@ -40,7 +40,7 @@ fine
 ,10R,(worst,option),
 ,2,SMD,SEE NOTES #1. dot on PCB,
 ,indicates,CATHODE,(stripe on,
-component).
+,,,component).,
 ,3.5MM,SOCKET,,
 ,Kobiconn,style,,
 ,8,Tayda:,A-2563 or Thonkiconn,
